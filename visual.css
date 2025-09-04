@@ -1,0 +1,95 @@
+body{
+    font-family: Georgia, serif;
+}
+.tituloapp{
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+.aolado{
+    display: flex;
+}
+.diviconlocal{
+    width:7%;
+    padding-left: 36%;
+}
+.divlocal{
+    width:57%;
+    font-size: 20px;
+}
+.iconlocal{
+    width: 100%;
+}
+.divicontempo{
+    padding-left: 3%;
+    margin-top: 5%;
+}
+.icontempo{
+    width: 25%;
+}
+.temperatura{
+    padding-top: 3%;
+    width: 22%;
+    font-size: 30px;
+    padding-right: 3%;
+    margin-top: 5%;
+    text-align: center;
+}
+.info{
+    margin: 5%;
+    background-color: rgb(255, 255, 188);
+    padding-top: 5%;
+    padding-bottom: 5%;
+    padding-left: 8%;
+    padding-right: 8%;
+    border: 1px solid gray;
+}
+.info2{
+    margin: 5%;
+    background-color: rgb(226, 242, 255);
+    padding-top: 5%;
+    padding-bottom: 5%;
+    padding-left: 8%;
+    padding-right: 8%;
+    border: 1px solid gray;
+}
+.subtitulos{
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+.maisinfo{
+    text-align: center;
+    background-color: rgb(238, 237, 237);
+    padding-top: 1%;
+    padding-bottom: 5%;
+    padding-left: 8%;
+    padding-right: 8%;
+    margin: 5%;
+    border: 1px solid gray;
+}
+.subsubtitulos{
+    font-size: 20px;
+}
+.max{
+    font-size: 20px;
+    text-align: center;
+    width: 50%;
+}
+.min{
+    font-size: 20px;
+    text-align: center;
+    width: 50%;
+}
+.link{
+    text-align: center;
+    font-size: 22px;
+    background-color: rgb(209, 252, 252);
+    margin: 5%;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    border: 1px solid rgb(0, 132, 255);
+}
+a{
+    text-decoration: none;
+}
